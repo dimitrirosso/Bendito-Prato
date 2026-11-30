@@ -1,0 +1,6 @@
+{
+  "name": "Bendito Prato",
+  "description": "Restaurante brasileiro contemporâneo em Cachoeirinha, RS. Buffet livre e por quilo, destaques gastronômicos e serviços para eventos especiais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
