@@ -2,15 +2,16 @@
 
 @theme {
   --font-display: "Playfair Display", Georgia, serif;
-  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --color-forest: #244536;
-  --color-forest-deep: #1A3328;
-  --color-olive: #78866A;
-  --color-cream: #F6F1E7;
-  --color-cream-soft: #EDE6D8;
-  --color-terracotta: #B96C4B;
-  --color-terracotta-hover: #9F583A;
-  --color-graphite: #292A26;
+  --font-sans:
+    "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-espresso: #5c403c;
+  --color-espresso-deep: #4a3330;
+  --color-taupe: #6e5b56;
+  --color-cream: #f6f1e7;
+  --color-cream-soft: #ede6d8;
+  --color-terracotta: #b96c4b;
+  --color-terracotta-hover: #9f583a;
+  --color-graphite: #292a26;
 }
 
 @layer base {
@@ -20,7 +21,10 @@
     background-color: var(--color-cream);
   }
 
-  h1, h2, h3, .font-display {
+  h1,
+  h2,
+  h3,
+  .font-display {
     font-family: var(--font-display);
   }
 }

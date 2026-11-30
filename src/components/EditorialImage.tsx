@@ -1,5 +1,5 @@
-import { useState } from 'react';
-import { UtensilsCrossed } from 'lucide-react';
+import { useState } from "react";
+import { UtensilsCrossed } from "lucide-react";
 
 interface EditorialImageProps {
   src: string;
@@ -12,7 +12,7 @@ interface EditorialImageProps {
 export function EditorialImage({
   src,
   alt,
-  className = '',
+  className = "",
   caption,
   priority = false,
 }: EditorialImageProps) {
@@ -21,11 +21,14 @@ export function EditorialImage({
   if (hasError) {
     return (
       <div
-        className={`flex flex-col items-center justify-center bg-[#244536]/10 text-[#244536] p-6 text-center ${className}`}
+        className={`flex flex-col items-center justify-center bg-[#5C403C]/10 text-[#5C403C] p-6 text-center ${className}`}
         role="img"
         aria-label={alt}
       >
-        <UtensilsCrossed className="w-7 h-7 mb-2 opacity-60" aria-hidden="true" />
+        <UtensilsCrossed
+          className="w-7 h-7 mb-2 opacity-60"
+          aria-hidden="true"
+        />
         <p className="text-sm font-medium max-w-xs">{alt}</p>
       </div>
     );
@@ -37,12 +40,12 @@ export function EditorialImage({
         src={src}
         alt={alt}
         referrerPolicy="no-referrer"
-        loading={priority ? 'eager' : 'lazy'}
+        loading="eager"
         onError={() => setHasError(true)}
         className={`w-full h-full object-cover ${className}`}
       />
       {caption ? (
-        <figcaption className="mt-2 text-xs text-[#78866A] leading-relaxed">
+        <figcaption className="mt-2 text-xs text-[#6E5B56] leading-relaxed">
           {caption}
         </figcaption>
       ) : null}

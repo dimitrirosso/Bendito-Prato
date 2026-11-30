@@ -1,18 +1,21 @@
-import { ArrowUpRight, Instagram } from 'lucide-react';
+import { ArrowUpRight, Instagram } from "lucide-react";
 import {
   buildWhatsAppUrl,
   IMAGES,
   NAV_LINKS,
   OPENING_HOURS,
   RESTAURANT_INFO,
-} from '../utils/benditoData';
-import { EditorialImage } from './EditorialImage';
+} from "../utils/benditoData";
+import { EditorialImage } from "./EditorialImage";
 
 export function InstagramAndFooter() {
   return (
     <>
       {/* SEÇÃO 09 — INSTAGRAM */}
-      <section id="instagram" className="py-16 lg:py-24 bg-[#F6F1E7] border-t border-[#244536]/12">
+      <section
+        id="instagram"
+        className="py-16 lg:py-24 bg-[#F6F1E7] border-t border-[#5C403C]/12"
+      >
         <div className="max-w-7xl mx-auto px-5 sm:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             <div className="lg:col-span-5">
@@ -20,12 +23,12 @@ export function InstagramAndFooter() {
                 <Instagram className="w-4 h-4" aria-hidden="true" />
                 <span>{RESTAURANT_INFO.instagramHandle}</span>
               </div>
-              <h2 className="mt-3 font-display text-3xl sm:text-4xl font-semibold leading-[1.12] text-[#244536] [text-wrap:balance]">
+              <h2 className="mt-3 font-display text-3xl sm:text-4xl font-semibold leading-[1.12] text-[#5C403C] [text-wrap:balance]">
                 Acompanhe o dia a dia do Bendito Prato.
               </h2>
               <p className="mt-4 text-base leading-relaxed text-[#292A26]/80">
-                Novidades, bastidores da cozinha e os destaques do nosso buffet compartilhados
-                diretamente no perfil oficial do Instagram.
+                Novidades, bastidores da cozinha e os destaques do nosso buffet
+                compartilhados diretamente no perfil oficial do Instagram.
               </p>
 
               <div className="mt-7">
@@ -33,7 +36,7 @@ export function InstagramAndFooter() {
                   href={RESTAURANT_INFO.instagramUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm font-medium text-[#F6F1E7] bg-[#B96C4B] hover:bg-[#9F583A] rounded-lg transition-colors duration-150 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#244536]"
+                  className="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm font-medium text-[#F6F1E7] bg-[#B96C4B] hover:bg-[#9F583A] rounded-lg transition-colors duration-150 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#5C403C]"
                 >
                   <span>Acompanhe Nosso Instagram</span>
                   <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
@@ -43,19 +46,19 @@ export function InstagramAndFooter() {
 
             {/* Honest Editorial Photography Triptych (no simulated fake feed posts) */}
             <div className="lg:col-span-7 grid grid-cols-3 gap-3 sm:gap-4">
-              <div className="aspect-[3/4] rounded-xl overflow-hidden border border-[#244536]/12 bg-[#EDE6D8]">
+              <div className="aspect-[3/4] rounded-xl overflow-hidden border border-[#5C403C]/12 bg-[#EDE6D8]">
                 <EditorialImage
                   src={IMAGES.vazioGrelhado}
                   alt="Vazio grelhado preparado no Bendito Prato"
                 />
               </div>
-              <div className="aspect-[3/4] rounded-xl overflow-hidden border border-[#244536]/12 bg-[#EDE6D8]">
+              <div className="aspect-[3/4] rounded-xl overflow-hidden border border-[#5C403C]/12 bg-[#EDE6D8]">
                 <EditorialImage
                   src={IMAGES.buffetSaladas}
                   alt="Variedade de saladas e acompanhamentos frescos"
                 />
               </div>
-              <div className="aspect-[3/4] rounded-xl overflow-hidden border border-[#244536]/12 bg-[#EDE6D8]">
+              <div className="aspect-[3/4] rounded-xl overflow-hidden border border-[#5C403C]/12 bg-[#EDE6D8]">
                 <EditorialImage
                   src={IMAGES.keyLimePie}
                   alt="Fatia de Key Lime Pie artesanal"
@@ -67,7 +70,7 @@ export function InstagramAndFooter() {
       </section>
 
       {/* SEÇÃO 10 — FOOTER */}
-      <footer className="bg-[#1A3328] text-[#F6F1E7] border-t border-[#F6F1E7]/10">
+      <footer className="bg-[#4A3330] text-[#F6F1E7] border-t border-[#F6F1E7]/10">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 py-14 lg:py-16">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-[#F6F1E7]/12">
             {/* Brand Identity */}
@@ -79,16 +82,15 @@ export function InstagramAndFooter() {
                 {RESTAURANT_INFO.name}
               </a>
               <p className="text-sm leading-relaxed text-[#F6F1E7]/75 max-w-xs">
-                Gastronomia brasileira contemporânea em Cachoeirinha, RS. Buffet livre e por quilo
-                no dia a dia e atendimento para eventos especiais.
+                Gastronomia brasileira contemporânea em Cachoeirinha, RS. Buffet
+                livre e por quilo no dia a dia e atendimento para eventos
+                especiais.
               </p>
             </div>
 
             {/* Navigation */}
             <div className="lg:col-span-2 space-y-3">
-              <p className="text-xs font-medium text-[#F6F1E7]/60">
-                Navegação
-              </p>
+              <p className="text-xs font-medium text-[#F6F1E7]/60">Navegação</p>
               <ul className="space-y-2 text-sm">
                 {NAV_LINKS.map((link) => (
                   <li key={link.href}>
@@ -105,13 +107,13 @@ export function InstagramAndFooter() {
 
             {/* Hours */}
             <div className="lg:col-span-3 space-y-3">
-              <p className="text-xs font-medium text-[#F6F1E7]/60">
-                Horários
-              </p>
+              <p className="text-xs font-medium text-[#F6F1E7]/60">Horários</p>
               <ul className="space-y-2 text-sm text-[#F6F1E7]/85">
                 {OPENING_HOURS.map((item) => (
                   <li key={item.id} className="flex flex-col">
-                    <span className="text-[#F6F1E7]/65 text-xs">{item.label}</span>
+                    <span className="text-[#F6F1E7]/65 text-xs">
+                      {item.label}
+                    </span>
                     <span className="tabular-nums">{item.hours}</span>
                   </li>
                 ))}
@@ -129,7 +131,7 @@ export function InstagramAndFooter() {
               <div className="space-y-1.5 pt-1 text-sm">
                 <div>
                   <a
-                    href={buildWhatsAppUrl('geral')}
+                    href={buildWhatsAppUrl("geral")}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 text-[#F6F1E7] hover:text-[#B96C4B] transition-colors tabular-nums"
