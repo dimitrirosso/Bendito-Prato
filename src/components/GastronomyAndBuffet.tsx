@@ -2,12 +2,9 @@ import { useState } from "react";
 import { ArrowUpRight, Check } from "lucide-react";
 import {
   buildWhatsAppUrl,
-  GASTRONOMY_PILLARS,
-  IMAGES,
   SERVICE_MODES,
   ServiceModeId,
 } from "../utils/benditoData";
-import { EditorialImage } from "./EditorialImage";
 
 export function GastronomyAndBuffet() {
   const [selectedMode, setSelectedMode] = useState<ServiceModeId>("local");
@@ -16,61 +13,10 @@ export function GastronomyAndBuffet() {
 
   return (
     <>
-      {/* SEÇÃO 02 — NOSSA GASTRONOMIA */}
-      <section id="gastronomia" className="py-16 lg:py-24 bg-[#F6F1E7]">
-        <div className="max-w-7xl mx-auto px-5 sm:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-stretch">
-            {/* Editorial Visual */}
-            <div className="lg:col-span-5 min-h-[320px] lg:min-h-[500px] rounded-xl overflow-hidden border border-[#5C403C]/12 bg-[#EDE6D8]">
-              <EditorialImage
-                src={IMAGES.buffetSaladas}
-                alt="Bancada do buffet com tigelas de cerâmica, saladas frescas e acompanhamentos variados"
-                className="lg:h-full"
-              />
-            </div>
-
-            {/* Editorial Copy + Numbered Gastronomy Pillars */}
-            <div className="lg:col-span-7 flex flex-col justify-between">
-              <div>
-                <p className="text-sm font-medium text-[#B96C4B]">
-                  Nossa gastronomia
-                </p>
-                <h2 className="mt-3 font-display text-3xl sm:text-4xl lg:text-[2.65rem] font-semibold leading-[1.12] text-[#5C403C] [text-wrap:balance]">
-                  Sabores que fazem bem ao dia.
-                </h2>
-                <p className="mt-4 text-base sm:text-lg leading-relaxed text-[#292A26]/80 max-w-2xl">
-                  No Bendito Prato, cada refeição é pensada para unir a
-                  familiaridade da comida brasileira com frescor, equilíbrio e
-                  variedade na medida certa para a sua rotina.
-                </p>
-              </div>
-
-              <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-6 pt-8 border-t border-[#5C403C]/12">
-                {GASTRONOMY_PILLARS.map((pillar) => (
-                  <div key={pillar.number} className="space-y-1.5">
-                    <div className="flex items-baseline gap-2.5">
-                      <span className="text-xs font-medium text-[#B96C4B] tabular-nums">
-                        {pillar.number}.
-                      </span>
-                      <h3 className="font-display text-xl font-semibold text-[#5C403C]">
-                        {pillar.title}
-                      </h3>
-                    </div>
-                    <p className="text-sm leading-relaxed text-[#292A26]/75">
-                      {pillar.description}
-                    </p>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* SEÇÃO 03 — BUFFET LIVRE E POR QUILO */}
+      {/* SEÇÃO — BUFFET LIVRE E POR QUILO */}
       <section
         id="buffet"
-        className="py-16 lg:py-24 bg-[#EDE6D8]/65 border-y border-[#5C403C]/12"
+        className="py-16 lg:py-24 bg-[#EDE6D8]/65 border-b border-[#5C403C]/12"
       >
         <div className="max-w-7xl mx-auto px-5 sm:px-8">
           <div className="max-w-2xl">

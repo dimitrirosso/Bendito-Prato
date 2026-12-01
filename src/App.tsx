@@ -3,13 +3,13 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import { Navbar } from './components/Navbar';
-import { HeroSection } from './components/HeroSection';
-import { GastronomyAndBuffet } from './components/GastronomyAndBuffet';
-import { HighlightsAndExperience } from './components/HighlightsAndExperience';
-import { EventsSection } from './components/EventsSection';
-import { ReviewsAndLocation } from './components/ReviewsAndLocation';
-import { InstagramAndFooter } from './components/InstagramAndFooter';
+import { Navbar } from "./components/Navbar";
+import { HeroSection } from "./components/HeroSection";
+import { GastronomyAndBuffet } from "./components/GastronomyAndBuffet";
+import { HighlightsAndExperience } from "./components/HighlightsAndExperience";
+import { EventsSection } from "./components/EventsSection";
+import { ReviewsAndLocation } from "./components/ReviewsAndLocation";
+import { InstagramAndFooter } from "./components/InstagramAndFooter";
 
 export default function App() {
   return (

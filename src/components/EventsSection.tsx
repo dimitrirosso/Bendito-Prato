@@ -114,18 +114,18 @@ export function EventsSection() {
             </div>
           </div>
 
-          {/* Illustrative Event Ambiance Photo (Honestly Labeled) */}
+          {/* Real On-Site Event Photo */}
           <div className="lg:col-span-7 flex flex-col justify-between gap-3">
             <div className="flex-1 min-h-[290px] sm:min-h-[380px] rounded-xl overflow-hidden border border-[#F6F1E7]/15 bg-[#4A3330]">
               <EditorialImage
-                src={IMAGES.eventos}
-                alt="Mesa posta com velas, taças e folhagens em referência ilustrativa de ambientação para eventos"
+                src={IMAGES.realEventoLocal}
+                alt="Decoração de aniversário de 50 anos realizada no salão do Bendito Prato com balões, flores e mesa de doces"
                 className="lg:h-full"
               />
             </div>
-            <p className="text-xs text-[#F6F1E7]/65 leading-relaxed">
-              Imagem ilustrativa de ambientação para celebrações · Consulte
-              nossa equipe pelo WhatsApp.
+            <p className="text-xs text-[#F6F1E7]/70 leading-relaxed">
+              Fotografia real de celebração realizada no Bendito Prato ·
+              Consulte nossa equipe pelo WhatsApp.
             </p>
           </div>
         </div>

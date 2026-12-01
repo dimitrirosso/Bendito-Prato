@@ -1,4 +1,4 @@
-import { ArrowUpRight, Instagram } from "lucide-react";
+import { ArrowUpRight, Camera, Instagram } from "lucide-react";
 import {
   buildWhatsAppUrl,
   IMAGES,
@@ -17,8 +17,8 @@ export function InstagramAndFooter() {
         className="py-16 lg:py-24 bg-[#F6F1E7] border-t border-[#5C403C]/12"
       >
         <div className="max-w-7xl mx-auto px-5 sm:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-            <div className="lg:col-span-5">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+            <div className="lg:col-span-4">
               <div className="inline-flex items-center gap-2 text-sm font-medium text-[#B96C4B]">
                 <Instagram className="w-4 h-4" aria-hidden="true" />
                 <span>{RESTAURANT_INFO.instagramHandle}</span>
@@ -45,25 +45,39 @@ export function InstagramAndFooter() {
             </div>
 
             {/* Honest Editorial Photography Triptych (no simulated fake feed posts) */}
-            <div className="lg:col-span-7 grid grid-cols-3 gap-3 sm:gap-4">
-              <div className="aspect-[3/4] rounded-xl overflow-hidden border border-[#5C403C]/12 bg-[#EDE6D8]">
-                <EditorialImage
-                  src={IMAGES.vazioGrelhado}
-                  alt="Vazio grelhado preparado no Bendito Prato"
-                />
+            <div className="lg:col-span-8">
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div className="aspect-[4/3] rounded-xl overflow-hidden border border-[#5C403C]/12 bg-[#EDE6D8]">
+                  <EditorialImage
+                    src={IMAGES.realCarnesBuffet}
+                    alt="Carnes grelhadas e opções quentes do buffet do Bendito Prato"
+                    className="transition-transform duration-500 ease-out hover:scale-[1.03]"
+                  />
+                </div>
+                <div className="aspect-[4/3] rounded-xl overflow-hidden border border-[#5C403C]/12 bg-[#EDE6D8]">
+                  <EditorialImage
+                    src={IMAGES.realIlhaSaladas}
+                    alt="Ilha de saladas frescas e variadas do Bendito Prato"
+                    className="transition-transform duration-500 ease-out hover:scale-[1.03]"
+                  />
+                </div>
+                <div className="aspect-[4/3] rounded-xl overflow-hidden border border-[#5C403C]/12 bg-[#EDE6D8]">
+                  <EditorialImage
+                    src={IMAGES.realIlhaDoces}
+                    alt="Ilha de doces e sobremesas variadas do Bendito Prato"
+                    className="transition-transform duration-500 ease-out hover:scale-[1.03]"
+                  />
+                </div>
               </div>
-              <div className="aspect-[3/4] rounded-xl overflow-hidden border border-[#5C403C]/12 bg-[#EDE6D8]">
-                <EditorialImage
-                  src={IMAGES.buffetSaladas}
-                  alt="Variedade de saladas e acompanhamentos frescos"
+              <p className="mt-3.5 flex items-center gap-2 text-xs text-[#6E5B56]">
+                <Camera
+                  className="w-3.5 h-3.5 text-[#B96C4B] shrink-0"
+                  aria-hidden="true"
                 />
-              </div>
-              <div className="aspect-[3/4] rounded-xl overflow-hidden border border-[#5C403C]/12 bg-[#EDE6D8]">
-                <EditorialImage
-                  src={IMAGES.keyLimePie}
-                  alt="Fatia de Key Lime Pie artesanal"
-                />
-              </div>
+                <span>
+                  Fotografias reais produzidas e registradas pelo Bendito Prato.
+                </span>
+              </p>
             </div>
           </div>
         </div>

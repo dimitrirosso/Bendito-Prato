@@ -13,9 +13,9 @@ export function HeroSection() {
     <section id="inicio" className="bg-[#F6F1E7] border-b border-[#5C403C]/12">
       <div className="max-w-7xl mx-auto px-5 sm:px-8 pt-10 pb-10 lg:pt-14 lg:pb-12">
         {/* 2-Column Editorial Split */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
           {/* Left Column: Editorial Typography & Primary Conversion */}
-          <div className="lg:col-span-6 flex flex-col justify-between py-2 hero-fade-in">
+          <div className="lg:col-span-5 flex flex-col justify-between py-2 hero-fade-in">
             <div>
               {/* Unboxed Editorial Metadata */}
               <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs sm:text-sm font-medium text-[#5C403C]">
@@ -82,10 +82,10 @@ export function HeroSection() {
           </div>
 
           {/* Right Column: Dominant Gastronomy Visual */}
-          <div className="lg:col-span-6 min-h-[280px] sm:min-h-[380px] lg:min-h-[460px] rounded-xl overflow-hidden border border-[#5C403C]/12 bg-[#EDE6D8] hero-fade-in">
+          <div className="lg:col-span-7 min-h-[280px] sm:min-h-[380px] lg:min-h-[440px] rounded-xl overflow-hidden border border-[#5C403C]/12 bg-[#EDE6D8] hero-fade-in">
             <EditorialImage
               src={IMAGES.hero}
-              alt="Mesa posta no Bendito Prato com carnes grelhadas, saladas frescas e acompanhamentos brasileiros"
+              alt="Buffet principal do Bendito Prato com pratos quentes, saladas variadas e mesas do salão"
               priority
               className="lg:h-full"
             />
