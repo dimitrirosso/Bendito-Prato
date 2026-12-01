@@ -95,7 +95,7 @@ export const IMAGES = {
   eventos: "/src/assets/images/aniversario-bendito_b1b8f5cb.jpeg",
   realCarnesBuffet: "/src/assets/images/image_03aea248.png",
   realIlhaSaladas: "/src/assets/images/image_6763e618.png",
-  realIlhaDoces: "/src/assets/images/doces_8b1da07a.png",
+  realIlhaDoces: "/src/assets/images/doces_8b1da07a.jpeg",
   realMiniHamburguer: "/src/assets/images/Mini_hamb_rgueres_9034df9d.png",
   realPizza: "/src/assets/images/pizza_f7191f0f.jpeg",
   realBuffetSushi: "/src/assets/images/Buffet_sushi_bf3cefd3.png",
